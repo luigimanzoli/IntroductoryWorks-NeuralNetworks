@@ -1,0 +1,4 @@
+T6V1 -> Primeira interação do feedfoward e backpropagation de ambas camadas, pesos W e bias B funcionando corretamente
+     -> Funções soltas
+     -> Precisa separar os valores de V do feedfoward para usar no backpropagation da primeira camada 
+     -> Precisa juntar as funções dos gradientes com o Levenberg-Marquadt para usar em mais de uma iteração
